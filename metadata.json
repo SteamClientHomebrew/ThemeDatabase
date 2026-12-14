@@ -158,6 +158,9 @@
         {
             "owner": "Fisnetia",
             "repo": "lumina"
+        },
+        {   "owner": "VibeHurt", 
+            "repo": "steam-glass" 
         }
     ]
 }
