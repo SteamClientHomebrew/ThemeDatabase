@@ -162,6 +162,10 @@
         {
             "owner": "Fisnetia",
             "repo": "lumina"
+        },
+        {
+            "owner": "skonuksal",
+            "repo": "cinder"
         }
     ]
 }
