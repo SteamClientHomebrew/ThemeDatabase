@@ -65,10 +65,6 @@
             "repo": "Steam-Enhanced"
         },
         {
-            "owner": "OHHIM",
-            "repo": "Steam360-Blades"
-        },
-        {
             "owner": "Plaer1",
             "repo": "ATOMS",
             "readme": "millennium.md"
@@ -143,9 +139,9 @@
             "owner": "NotKuromi",
             "repo": "NeonInTheWoods"
         },
-        { 
-            "owner": "Blade04208", 
-            "repo": "xbox360-blades" 
+        {
+            "owner": "Blade04208",
+            "repo": "xbox360-blades"
         },
         {
             "owner": "Blackhagwag",
@@ -178,6 +174,10 @@
         {
             "owner": "Yesanith",
             "repo": "drifter"
+        },
+        {
+            "owner": "Bythron",
+            "repo": "Cristal"
         },
         {
             "owner": "Jakobhyn",
